@@ -1,0 +1,88 @@
+Albuquerque NM
+Atlanta GA
+Baltimore MD
+Billings MT
+Birmingham AL
+Boise ID
+Buffalo NY
+Burlington VT
+Charleston WV
+Cheyenne WY
+Chicago IL
+Columbus OH
+Denver CO
+Des Moines IA
+Detroit MI
+Fargo ND
+Hartford CT
+Houston TX
+Indianapolis IN
+Jackson MS
+Kansas City MO
+Las Vegas NV
+Little Rock AR
+Louisville KY
+Manchester NH
+Memphis TN
+Milwaukee WI
+Minneapolis MN
+Newark NJ
+Oklahoma City OK
+Omaha NE
+Philadelphia PA
+Phoenix AZ
+Portland ME
+Portland OR
+Providence RI
+Richmond VA
+Sacramento CA
+Salt Lake City UT
+Sioux Falls SD
+Spokane WA
+Tampa FL
+Wichita KS
+Wilmington DE
+Worcester MA
+Akron OH
+Albany NY
+Augusta GA
+Baton Rouge LA
+Canton OH
+Chattanooga TN
+Cincinnati OH
+Dallas TX
+Dayton OH
+El Paso TX
+Flint MI
+Fort Myers FL
+Fort Wayne IN
+Fort Worth TX
+Gary IN
+Grand Rapids MI
+Greensboro NC
+Greenville SC
+Huntsville AL
+Jacksonville FL
+Knoxville TN
+Lansing MI
+Macon GA
+Mobile AL
+Montgomery AL
+Nashville TN
+Norfolk VA
+Orlando FL
+Pittsburgh PA
+Roanoke VA
+Rochester NY
+Saint Petersburg FL
+San Antonio TX
+Savannah GA
+Shreveport LA
+South Bend IN
+Springfield MO
+Syracuse NY
+Toledo OH
+Topeka KS
+Tulsa OK
+Winston-Salem NC
+Youngstown OH
